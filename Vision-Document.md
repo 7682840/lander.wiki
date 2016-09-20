@@ -9,8 +9,7 @@
 7. Risks: A list of the critical project risks, mitigation strategies, and contingency plans.
 8. Assumptions: A list of key assumptions and decisions (if applicable).
 9. Software development process: An indication of the process being followed (if applicable).
-10. Other project details (where applicable): 
-* team makeup (resourcing plan) 
+10. Other project details (where applicable): * team makeup (resourcing plan) 
 
 b.	budget constraints
 c.	communication plans
