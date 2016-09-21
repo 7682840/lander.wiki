@@ -13,23 +13,27 @@ This project will have zero funding and will purely be for research and self-lea
 ###6. Release plan
 The release plan will consist of 4 iterations/phases of development following the Disciplined Agile Delivery (DAD) software development approach. Throughout the whole process it is important we have input from both test users and the project owner.
 
-####+ Week 6-7 Planning
-Work on vision for project and game.
-Organise project details and roles.
-Ascertain requirements.
-Construct broad implementation overview.
-####+ Week 7-8 Development
--Start development.
--Test constantly against requirements.
--Record issues.
-####+ Week 9-10 Development
--Continue development
--Test constantly.
--Record issues.
-####+ Week 11-12 Testing
--Fix any existing issues.
--Implement any extended functionality if time permitting.
--Test against requirements.
+#### Week 5-6 Planning
+* Work on vision for project and game.
+* Organise project details and roles.
+* Ascertain requirements.
+* Construct broad implementation overview.
+
+#### Week 7-8 Development
+* Start development.
+* Test constantly against requirements.
+* Record issues.
+
+#### Week 9-10 Development
+* Continue development.
+* Test constantly.
+* Record issues.
+
+#### Week 11-12 Testing
+* Fix any existing issues.
+* Implement any extended functionality if time permitting.
+* Test against requirements.
+
 ###7. Risks: A list of the critical project risks, mitigation strategies, and contingency plans.
 ###8. Assumptions: A list of key assumptions and decisions (if applicable).
 ###9. Software development process: An indication of the process being followed (if applicable).
