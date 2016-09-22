@@ -40,7 +40,21 @@ The release plan will consist of 4 iterations/phases of development following th
 
 ![Diagram of release plan](http://i.imgur.com/aN6WHAr.png width="500")
 
-###7. Risks: A list of the critical project risks, mitigation strategies, and contingency plans.
+###7. Risks
+The critical project risks fall under the following categories:
+* Schedule
+* Budget
+* Operational
+* Technical
+* Programmatic
+
+####Schedule Risks
+The schedule risks for this project are as follows: 
+* Under-estimation of the required time for the development of the project. Parts of the development process may take longer than estimated causing an overflow into other areas of development leading to breakdowns. These breakdowns could cause the project to not be completed on time or not at all.
+* Failure to properly discern project scope and features. Throughout the project other features and extensions may present themselves that have not been planned for. This could lead to extra time being needed for development.
+* Unforseen personal circumstances. Personal circumstances such as illness or other situations may occur that hinder a team member's ability to perform their required tasks, setting the project behind schedule.
+
+#### 
 ###8. Assumptions: A list of key assumptions and decisions (if applicable).
 ###9. Software development process: An indication of the process being followed (if applicable).
 ###10. Other project details (where applicable): 
