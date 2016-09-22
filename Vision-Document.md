@@ -38,7 +38,7 @@ The release plan will consist of 4 iterations/phases of development following th
 * Implement any extended functionality if time permitting.
 * Test against requirements.
 
-![Diagram of development outline](wiki_images/release_plan.PNG)
+![Battleships Game Board Grid](wiki_images/release_plan.png)
 
 ###7. Risks: A list of the critical project risks, mitigation strategies, and contingency plans.
 ###8. Assumptions: A list of key assumptions and decisions (if applicable).
