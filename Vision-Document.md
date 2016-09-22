@@ -50,11 +50,26 @@ The critical project risks fall under the following categories:
 
 ####Schedule Risks
 The schedule risks for this project are as follows: 
-* Under-estimation of the required time for the development of the project. Parts of the development process may take longer than estimated causing an overflow into other areas of development leading to breakdowns. These breakdowns could cause the project to not be completed on time or not at all.
-* Failure to properly discern project scope and features. Throughout the project other features and extensions may present themselves that have not been planned for. This could lead to extra time being needed for development.
-* Unforseen personal circumstances. Personal circumstances such as illness or other situations may occur that hinder a team member's ability to perform their required tasks, setting the project behind schedule.
+* Under-estimation of the required time for the development of the project: Parts of the development process may take longer than estimated causing an overflow into other areas of development leading to breakdowns. These breakdowns could cause the project to not be completed on time or not at all.
+* Failure to properly discern project scope and features: Throughout the project other features and extensions may present themselves that have not been planned for. This could lead to extra time being needed for development.
+* Unforseen personal circumstances: Personal circumstances such as illness or other situations may occur that hinder a team member's ability to perform their required tasks, setting the project behind schedule.
 
-#### 
+####Budget Risks
+* Unplanned costs: Although this project has no monetary budget dure to it's nature, their may be unplanned costs that are incurred for various reasons.
+* Project expansion: There may be unplanned expansions to the project that introduce additional costs (mainly time) that were not planned for.
+
+####Operational Risks
+* Missing Knowledge: Members of the team may not have the required knowledge or may find they need to learn new techonologies to complete development that they had not recognised earlier.
+* Missing commmunication: Members may miss certain communications which could lead to confusion within the team.
+* Availability: Team members' availability may change unexpectedly.
+
+####Technical Risks
+* Changing project requirements/scope: The scope of the project may change unexpectedly during development.
+* Underestimation of complexity: The project complexity may have been underestimated.
+* Unforseen integration problems: Various aspects of the project may fail to integrate as expected.
+
+####Programmatic Risks
+* Project requirement changes: The projects requirements may change unexpectedly.
 ###8. Assumptions: A list of key assumptions and decisions (if applicable).
 ###9. Software development process: An indication of the process being followed (if applicable).
 ###10. Other project details (where applicable): 
