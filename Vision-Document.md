@@ -74,7 +74,7 @@ The schedule risks for this project are as follows:
 ####Mitigation Strategies
 In order to mitgate these risks proper planning must be taken however not all risks can be prepared for. In these cases a plan for dealing with the risk when it occurs needs to be adopted. When risks occur a prority system needs to be undertaken in order to determine what is most important and what can be forfeited.
 
-<img src="images/risk_table.png" alt="Risk table"/>
+<img src="images/risk_table.png" width="500px" alt="Risk table"/>
 
 ###8. Assumptions: A list of key assumptions and decisions (if applicable).
 ###9. Software development process: An indication of the process being followed (if applicable).
