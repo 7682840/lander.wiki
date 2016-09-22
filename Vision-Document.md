@@ -72,7 +72,7 @@ The schedule risks for this project are as follows:
 * **Project requirement changes:** The projects requirements may change unexpectedly.
 
 ####Mitigation Strategies
-In order to mitgate these risks proper planning must be taken however not all risks can be prepared for. In these cases a plan for dealing with the risk when it occurs needs to be adopted. For most of these risks a prority system needs to be undertaken in order to determine what is most important and what can be forfeited.
+In order to mitgate these risks proper planning must be taken however not all risks can be prepared for. In these cases a plan for dealing with the risk when it occurs needs to be adopted. When risks occur a prority system needs to be undertaken in order to determine what is most important and what can be forfeited.
 
 
 ###8. Assumptions: A list of key assumptions and decisions (if applicable).
