@@ -9,8 +9,7 @@ The game itself will be a simplistic take on the classic lunar lander arcade gam
 
 Zac, the product owner will be reponsible for the overall design and direction of the game, and making sure he's happy with the product. Jason will be developing the back end and game logic necessary for the lunar lander game to work. Sean will be working on the front-end, as well as helping with back end when necessary, and vice versa.
 
-![Diagram showing initial architecture](images/architecture.png)
-<img src="images/architecture.png"/>
+![Diagram showing initial architecture](http://i.imgur.com/OQAxaf2.png)
 
 ###4. Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
 ###5. Cost estimation & Funding strategy
@@ -39,7 +38,7 @@ The release plan will consist of 4 iterations/phases of development following th
 * Implement any extended functionality if time permitting.
 * Test against requirements.
 
-![Diagram of release plan](images/release_plan.png)
+![Diagram of release plan](http://i.imgur.com/aN6WHAr.png
 
 ###7. Risks: A list of the critical project risks, mitigation strategies, and contingency plans.
 ###8. Assumptions: A list of key assumptions and decisions (if applicable).
