@@ -7,6 +7,10 @@ Our game, SwinLander, will be developed as a standalone desktop application for 
 
 The game itself will be a simplistic take on the classic lunar lander arcade game and the many spinoffs from this. Players will be required to pilot a lunar lander using thrusters and with limited fuel, avoiding obstacles, ultimately to touch down on a landing platform on the moon surface. If they hit obstacles or land with too high velocity the lunar lander blows up and they lose the game. Obviously this game has a heavy underpinning in physics with programming for mass, velocities, and gravity constraints crucial. Ultimately our focus will first be on implementing the core functionality first, with graphics and pleasing visual aesthetics being something that can be updated if required at a later date.
 
+Zac, the product owner will be reponsible for the overall design and direction of the game, and making sure he's happy with the product. Jason will be developing the back end and game logic necessary for the lunar lander game to work. Sean will be working on the front-end, as well as helping with back end when necessary, and vice versa.
+
+![Diagram showing initial architecture](http://imgur.com/a/87RA8)
+
 ###4. Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
 ###5. Cost estimation & Funding strategy
 This project will have zero funding and will purely be for research and self-learning purposes. We aim to be able to develop this game at no cost. Obviously as students we have a wide range of access to professional development IDE’s that do not require us to pay. This also means that any assets we use in the game must be royalty free for public and common use, and/or designed by our own team. We are unsure as to whether we would like the game to generate revenue, most likely it will be purely for the research and learning purposes as indicated above. 
