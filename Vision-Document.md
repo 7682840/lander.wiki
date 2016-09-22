@@ -9,7 +9,7 @@ The game itself will be a simplistic take on the classic lunar lander arcade gam
 
 Zac, the product owner will be reponsible for the overall design and direction of the game, and making sure he's happy with the product. Jason will be developing the back end and game logic necessary for the lunar lander game to work. Sean will be working on the front-end, as well as helping with back end when necessary, and vice versa.
 
-![Diagram showing initial architecture](http://imgur.com/a/87RA8)
+![Diagram showing initial architecture](http://imgur.com/OQAxaf2)
 
 ###4. Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
 ###5. Cost estimation & Funding strategy
