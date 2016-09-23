@@ -77,10 +77,20 @@ In order to mitgate these risks proper planning must be taken however not all ri
 ![Risk Table](http://i.imgur.com/PFca3gB.png)
 
 ###8. Assumptions: A list of key assumptions and decisions (if applicable).
-###9. Software development process: An indication of the process being followed (if applicable).
-###10. Other project details (where applicable): 
-    - team makeup (resourcing plan) 
-    - budget constraints
-    - communication plans
-    - escalation procedures, and
-    - governance strategy.
+
+
+###9. Software development process
+A Disciplined Agile Delivery process will be followed for this project's development. This process focuses heavily on self-motivation and organisation as well as collaboration between team members. There is no concrete team hierachy, although team members od have certain roles such as product owner, team lead (often shared around) and team member. The process will focus on iterative development with unit testing throughout the development phase, concentrating on getting iterations of the software finished and working over documentation and paperwork.
+
+
+###10. Team Makeup
+The team roles are as follows:
+**Product Owner:** Zac Plumridge
+**Front-end developer:** Sean Nelson
+**Back-end developer:** Jason Stanton
+**Team lead:** Shared between team members each week.
+ 
+###11. Communication Plans
+The team will communicate online via Slack integrated with Trello. 
+Trello will be used to manage team tasks. 
+The team will meet at least once a week in person for a meeting. If they cannot meet in person a digital meeting will take place.
