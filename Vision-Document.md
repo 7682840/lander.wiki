@@ -1,7 +1,17 @@
 # Project Vision
 
 ###1. Executive summary
+The purpose of the Moon Lander Game is to build an application which combines two polar opposites, videogames and studying. Younger age groups often refuse to study especially in a class such as science where information and theories can be hard to grasp. By using games as a way to teach and inform students they can be more engaged, driven and even show signs of enthusiasm.  
+
+The game revolves around the player attempting to land their spaceship on various planets, arrow keys are used to try and negate the effects of gravity. When landing successfully you have to answer a question regarding one of the Apollo missions. If you are incorrect in your answer then your score is saved but you cannot continue, if you are correct you can continue on playing and adding to your score until you answer a question wrong. Your highest score is saved and displayed on the menu.  
+
+By including this as an added bonus to every textbook we can expect further rises in market share as there is nothing like this on the market, we predict that schools using competitors branded science textbooks will swap to ours for the sole purpose of the included game to aid in learning and motivation in the subject.
+
 ###2. Problem: The business problem that is being addressed and the value to your organization of doing so. 
+Less and less science books are being bought by the year, our profits are down and our shareholders are not happy. Our stocks are starting to become a liability in the market we need to come up with a solution to get back to how things once were.  Our research estimates that if nothing is done in an attempt to recover textbook sales the company will be at risk to bankruptcy .  
+
+We have established our textbooks are still the best on the market and are priced lower than competition, our market share is at 83% and has not dropped but actually increased. We have determined that there must be due to a lack of interest in the subject,  from investigation of our sales we can see that the only textbook with unaffected sales are first year textbooks. We can tell students that continue in science are still buying our textbook as there are no changes in market share. We need a way to get students more interested in science while also offering something the competition doesn’t have to boost profits and keep our investors happy. 
+
 ###3. Initial architecture
 Our game, SwinLander, will be developed as a standalone desktop application for Windows using C#. The IDE is yet to be determined as there are advantages and disadvantages for using Visual Studio when compared with Xamarin.
 
