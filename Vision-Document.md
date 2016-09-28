@@ -60,7 +60,7 @@ The release plan will consist of 4 iterations/phases of development following th
 * Implement any extended functionality if time permitting.
 * Test against requirements.
 
-![Diagram of release plan](http://i.imgur.com/aN6WHAr.png width="500")
+![Diagram of release plan](http://i.imgur.com/aN6WHAr.png)
 
 ###7. Risks
 The critical project risks fall under the following categories:
