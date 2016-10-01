@@ -99,11 +99,11 @@ In order to mitgate these risks proper planning must be taken however not all ri
 ![Risk Table](http://i.imgur.com/PFca3gB.png)
 
 
-###9. Software development process
+###8. Software development process
 A Disciplined Agile Delivery process will be followed for this project's development. This process focuses heavily on self-motivation and organisation as well as collaboration between team members. There is no concrete team hierachy, although team members od have certain roles such as product owner, team lead (often shared around) and team member. The process will focus on iterative development with unit testing throughout the development phase, concentrating on getting iterations of the software finished and working over documentation and paperwork.
 
 
-###10. Team Makeup
+###9. Team Makeup
 The team roles are as follows:
 
 **Product Owner:** Zac Plumridge
@@ -114,7 +114,7 @@ The team roles are as follows:
 
 **Team lead:** Shared between team members each week.
  
-###11. Communication Plans
+###10. Communication Plans
 The team will communicate online via Slack integrated with Trello. 
 
 Trello will be used to manage team tasks. 
