@@ -1,0 +1,5 @@
+* When the game is first started the lander is in the air away from the landing pad. Physics are in action from the beginning so the lander will begin to fall to the ground.
+* The player will have to use the arrow keys to control the lander's propulsion and landers angle. Using them to their advantage the player will have to slowly guide the lander onto the launch pad.
+* Once the player has done so the game adds score for landing and then asks a basic question that relates to science.
+* If the player answers correct they get to continue onto the next section and adding onto their score, if they answer incorrect the game finishes and their score is saved if it beats the current high score. 
+* The Main Menu is displayed once again and the player can choose if they want to play, view instructions or quit. Their score is highest score so far is displayed on the main menu.
