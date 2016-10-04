@@ -14,9 +14,7 @@ Our game, Moon Lander, will be developed as a standalone desktop application for
 
 The game itself will be a simplistic take on the classic lunar lander arcade game and the many spinoffs from this. Players will be required to pilot a lunar lander using thrusters and with limited fuel, avoiding obstacles, ultimately to touch down on a landing platform on the moon surface. The scientific questions will be asked only is the lander lands. If they hit obstacles or land with too high velocity the lunar lander blows up and the game ends with the current score. Obviously this game has a heavy underpinning in physics with programming for mass, velocities, and gravity constraints crucial. Ultimately our focus will first be on implementing the core functionality first, with graphics and pleasing visual aesthetics being something that can be updated if required at a later date.
 
-Zac, the product owner will be reponsible for the overall design and direction of the game, and making sure he's happy with the product. Jason will be developing the back end and game logic necessary for the lunar lander game to work. Sean will be working on the front-end, as well as helping with back end when necessary, and vice versa.
-
-![Diagram showing initial architecture](http://i.imgur.com/OQAxaf2.png)
+![Diagram showing initial architecture](http://i.imgur.com/mnDe7cY.png)
 
 ###4. Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
 Our target audience is children approximately 12 years’ of age. Simplicity is essential for this age group so graphical consistency is key and should reflect the theme of space and science in a simplistic way.
