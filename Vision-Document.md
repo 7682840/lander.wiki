@@ -1,23 +1,13 @@
 # Project Vision
 
 ###1. Executive summary
-The purpose of the Moon Lander Game is to build an application which combines two polar opposites, videogames and studying. Younger age groups often refuse to study especially in a class such as science where information and theories can be hard to grasp. By using games as a way to teach and inform students they can be more engaged, driven and even show signs of enthusiasm. This new product should persuade more interest in the subject and solve SciBooks' problems with dropping sales.
-
+The purpose of the Moon Lander Game is to build an application which combines two polar opposites, videogames and studying. Younger age groups often refuse to study especially in a class such as science where information and theories can be hard to grasp. By using games as a way to teach and inform students they can be more engaged, driven and even show signs of enthusiasm.  
 The game revolves around the player attempting to land their spaceship on various planets, arrow keys are used to try and negate the effects of gravity. When landing successfully you have to answer a question regarding one of the Apollo missions. If you are incorrect in your answer then your score is saved but you cannot continue, if you are correct you can continue on playing and adding to your score until you answer a question wrong. Your highest score is saved and displayed on the menu.  
 
-By including this as an added bonus to every beginner textbook SciBook sells we can expect further rises in the beginner science book market share as there is nothing like this on the market, we predict that schools using competitor branded science textbooks will swap to SciBooks' even if it's for the sole purpose of the included game as an aid in learning and motivation for the subject.
+We believe that this game can be used as a tool to encourage interest in science for children first being introduced to the subject.
 
-###2. Problem: The business problem that is being addressed and the value to your organization of doing so. 
-Less and less science books are being bought by the year, our profits are down and our shareholders are not happy. Our stocks are starting to become a liability in the market we need to come up with a solution to get back to how things once were.  Our research estimates that if nothing is done in an attempt to recover textbook sales the company will be at risk to bankruptcy .  
-
-We have established our textbooks are still the best on the market and are priced lower than competition, our market share is at 83% and has not dropped but actually increased. We have determined that there must be due to a lack of interest in the subject,  from investigation of our sales we can see that the only textbook with unaffected sales are first year textbooks. We can tell students that continue in science are still buying our textbook as there are no changes in market share. We need a way to get students more interested in science while also offering something the competition doesn’t have to boost profits and keep our investors happy. 
-
-We want a game that can encourage learning for kids in 6th grade, games have been shown to provide a different perspective for kids and so we would like to use that to our advantage. If you can create a solution that proves to be effective we would be happy to talk about large quantities of company stock and possibly futures job openings in a new IT division as a thank you.  
-
-
-  
-
-From Scibooks
+###2. Problem: The business problem that is being addressed and the value to your organization of doing so.  
+Science is not easy for children to relate to especially early on in their school life. We want a game that can encourage participation in science for kids in 6th grade who are just being introduced to the subject, games have been shown to provide a different perspective for kids and so we would like to use that to our advantage.  
 
 ###3. Initial architecture
 Our game, Moon Lander, will be developed as a standalone desktop application for Windows using C#. The IDE is yet to be determined as there are advantages and disadvantages for using Visual Studio when compared with Xamarin.
@@ -35,7 +25,8 @@ Our target audience is children approximately 12 years’ of age. Simplicity is 
 *	The game should have a competitive aspect or replay value
 
 ###5. Cost estimation & Funding strategy
-This project will have zero funding as our involvement and work for SciBooks is through a Swinburne industry based learning program where we are paid for how well we do. We aim to be able to develop this game at no cost. Obviously as students we have a wide range of access to professional development IDE’s that do not require us to pay. This also means that any assets we use in the game must be royalty free for public and common use, designed by our own team or supplied by SciBooks. SciBooks doesn't want the game to generate revenue, most likely it will be purely for the research and learning purposes as indicated above. 
+We will be producing SwinLander to test our agile development skills and for our SWE20001 HD project. Obviously as students we have a wide range of access to professional development IDE’s that do not require us to pay. This also means that any assets we use in the game must be royalty free for public and common use or designed by our own team. The game doesn't have to be profitable however it's not out of the question.
+
 ###6. Release plan
 The release plan will consist of 4 iterations/phases of development following the Disciplined Agile Delivery (DAD) software development approach. Throughout the whole process it is important we have input from both test users and the project owner.
 
